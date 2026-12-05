@@ -830,6 +830,10 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
 .zoom-box.is-tall{justify-content:flex-start;overflow-y:auto}
 .zoom-box.is-tall figure{width:min(1100px,100%)}
 .zoom-box .film-close{position:fixed;top:16px;right:16px;z-index:2;background:rgba(11,10,9,.7)}
+.hero h1{max-width:9ch;font-size:clamp(60px,9.4vw,156px);line-height:.92}
+@media (max-width:640px){.hero h1{font-size:clamp(54px,16vw,74px)}}
+.hero-ctas{display:flex;align-items:center;flex-wrap:wrap;gap:16px 28px}
+.hero-link{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#fff}
 </style>
 </head>
 <body>
@@ -1423,19 +1427,22 @@ function viewHome(){
   const feat = ARTICLES.filter(a => a.featured);
   const quoteArt = artBy("lighting-design-poetics-of-light");
   return `
-  <section class="hero" aria-label="Cover story">
+  <section class="hero" aria-label="Cover">
     ${img("cover-lawang-sewu", "Arcaded gallery of Lawang Sewu, Semarang, with white arches, yellow brick bands and stone bases in strong sunlight", {eager:true, label:"Lawang Sewu, Semarang"})}
     <div class="hero-top"><div class="wrap"><span>The Cover</span><span>Lawang Sewu, Semarang — Visualization by CAGARUPA</span></div></div>
     <div class="hero-inner">
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">Cover Story · ${catBy(hero.category).name}</span>
-          <h1 class="display">Architecture that <em>breathes</em> with the tropics</h1>
-          <div class="hero-meta"><span>By ${AUTHORS[hero.author].name}</span><span>${fmtDate(hero.date)}</span><span>${readTime(hero)} min read</span></div>
+          <span class="eyebrow">CAGARUPA · Architectural Animation Studio</span>
+          <h1 class="display">Spaces tell <em>stories</em></h1>
+          <div class="hero-meta"><span>Architecture</span><span>Interior Design</span><span>Animation</span></div>
         </div>
         <div class="hero-side">
-          <p>${esc(hero.dek)}</p>
-          <a class="btn light" href="#/article/${hero.slug}">Read the story <span class="arr">→</span></a>
+          <p>Heritage buildings, interiors and the craft of architectural animation — CAGARUPA Journal retells the stories that spaces hold, from the arcades of Lawang Sewu to the Great Hall of Pos Bloc.</p>
+          <div class="hero-ctas">
+            <a class="btn light" href="#/journal">Explore the journal <span class="arr">→</span></a>
+            <a class="hero-link link-line" href="#/about">About the studio</a>
+          </div>
         </div>
       </div>
     </div>
