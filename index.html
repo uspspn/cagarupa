@@ -34,7 +34,7 @@
 <!-- Performance -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -873,6 +873,286 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
 .art-cover.fit-contain .media img{object-fit:contain}
 .card .media img[alt^="Isometric and orthographic"]{object-position:center 40%}
 .card .media:has(img[alt^="Isometric and orthographic"]){background:#fff}
+
+/* ==========================================================
+   EDITORIAL REFINEMENT LAYER
+   International architecture-magazine finish: warmer paper,
+   a dedicated reading serif, calmer rhythm, landscape-first
+   image proportions and a navigation that survives on mobile.
+   ========================================================== */
+:root{
+  --ink:#141210;
+  --ink-2:#2e2a26;
+  --ink-3:#5b554d;
+  --paper:#fcfaf6;
+  --paper-2:#f8f5ef;
+  --stone:#f2ede5;
+  --stone-2:#e6dfd3;
+  --warm:#8a7b6a;
+  --warm-2:#bcae9c;
+  --line:#e5dfd5;
+  --line-2:#d3cabd;
+  --text:"Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --wrap:1440px;
+  --gutter:clamp(20px, 5vw, 84px);
+  --col-gap:clamp(24px, 2.8vw, 48px);
+  --section:clamp(88px, 11.5vw, 184px);
+  --header-h:130px;
+}
+body{background:var(--paper);line-height:1.62;font-feature-settings:"kern","liga"}
+h1,h2,h3,h4{font-kerning:normal}
+.eyebrow{font-size:10.5px;letter-spacing:.22em}
+.display{font-weight:400;letter-spacing:-.03em}
+.btn{padding:18px 32px;letter-spacing:.2em}
+
+/* ---------- Header & navigation ---------- */
+.topbar{background:var(--paper)}
+.topbar .wrap{height:36px}
+.topbar .tagline{font-size:14.5px}
+header.site{background:rgba(252,250,246,.92)}
+.masthead{height:84px}
+header.site.scrolled .masthead{height:62px}
+.logo .brand-word{width:clamp(160px,13.5vw,210px)}
+header.site.scrolled .logo .brand-word{width:clamp(132px,10vw,160px)}
+.head-left,.head-right{gap:22px}
+.head-left .small-link{font-size:10.5px;letter-spacing:.2em}
+.issue-mini{font-size:16px;color:var(--warm)}
+.sub-btn{display:inline-flex;align-items:center;height:36px;padding:0 18px;border:1px solid var(--ink);border-radius:100px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;white-space:nowrap;transition:background .35s var(--ease),color .35s var(--ease)}
+.sub-btn:hover{background:var(--ink);color:#fff}
+nav.primary ul{height:46px;gap:clamp(22px,3.2vw,54px)}
+nav.primary a{font-size:11px;letter-spacing:.18em;padding:4px 0}
+nav.primary a.link-line::after{bottom:0}
+.search-overlay{background:rgba(252,250,246,.985)}
+.search-form input{font-weight:400}
+.sr-item .media{aspect-ratio:4/3}
+.sr-item{grid-template-columns:132px 1fr}
+
+/* ---------- Hero ---------- */
+.hero h1{font-weight:400;letter-spacing:-.035em;line-height:.9}
+.hero-side p{font-family:var(--text);font-size:17.5px;line-height:1.6;font-weight:300}
+.hero-meta{letter-spacing:.22em}
+
+/* ---------- Section scaffolding ---------- */
+.sec-head{gap:24px;padding-bottom:22px;margin-bottom:clamp(44px,5.5vw,84px)}
+.sec-head h2{font-weight:400;font-size:clamp(40px,5.4vw,84px);line-height:.92;letter-spacing:-.03em}
+.sec-head .num{padding-bottom:10px}
+.manifesto p{font-size:clamp(30px,3.7vw,58px);line-height:1.12;letter-spacing:-.018em;max-width:26ch}
+
+/* ---------- Article cards ---------- */
+.featured{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,88px)}
+.card .media{aspect-ratio:4/3}
+.card.big .media{aspect-ratio:4/3}
+.card.wide .media{aspect-ratio:3/2}
+.card.row{grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:24px}
+.card.row .media{aspect-ratio:1/1}
+.card-body{padding-top:20px}
+.card .meta{justify-content:flex-start;gap:12px;padding-bottom:0;border-bottom:0}
+.card .meta .cat{color:var(--brand)}
+.card .meta .eyebrow + .eyebrow::before{content:"";display:inline-block;width:18px;height:1px;background:currentColor;vertical-align:middle;margin:-2px 12px 0 0;opacity:.55}
+.card h3{font-weight:500;font-size:clamp(25px,2vw,32px);line-height:1.06;letter-spacing:-.015em;margin-top:12px;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:.14em;transition:text-decoration-color .45s var(--ease)}
+.card:hover h3{color:var(--ink);text-decoration-color:currentColor}
+.card.big h3{font-weight:400;font-size:clamp(38px,4.2vw,66px);line-height:.98;letter-spacing:-.028em;margin-top:16px}
+.card.row h3{font-size:clamp(21px,1.7vw,26px)}
+.card p.excerpt{font-family:var(--text);font-size:16px;line-height:1.6;color:var(--ink-3);margin-top:12px;max-width:46ch}
+.card.big p.excerpt{font-size:18.5px;line-height:1.58;max-width:52ch}
+.card .byline{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.card.row .byline{border-top:0;padding-top:0;margin-top:12px}
+.card .media img[alt^="Isometric and orthographic"]{object-fit:contain}
+.hover-zoom .media img{transition:transform 1.6s var(--ease),opacity .7s}
+.hover-zoom:hover .media img{transform:scale(1.035)}
+.film-badge{top:16px;left:16px;font-size:9px}
+.grid{gap:clamp(64px,7vw,112px) var(--col-gap)}
+.grid .card{display:flex;flex-direction:column}
+.grid .card .card-body{flex:1;display:flex;flex-direction:column}
+.grid .card p.excerpt{margin-bottom:20px}
+.grid .card .byline{margin-top:auto}
+.chip{font-size:10px;padding:11px 20px}
+
+/* Category tiles, quote, studio, references */
+.cat-tile h3{font-weight:400;font-size:clamp(30px,2.8vw,44px)}
+.cat-tile .label{padding-top:18px}
+.quote-band blockquote{font-size:clamp(32px,3.8vw,60px);line-height:1.08;letter-spacing:-.02em}
+.studio-band .lead{font-family:var(--serif)}
+.ref{padding:30px 0 28px}
+.ref p{font-family:var(--text);font-size:16px;line-height:1.6}
+.pf .media{aspect-ratio:4/3}
+.pf p,.svc p,.member2 p,.founder p.bio,.about-intro2 .scope,.collab p,.ref-suggest p{font-family:var(--text)}
+.newsletter h2,.collab h2,.founder h3,.ref-suggest h2{font-weight:400}
+
+/* ---------- Page heads ---------- */
+.page-head{padding:clamp(72px,10vw,156px) 0 clamp(44px,5.5vw,80px)}
+.page-head h1{font-weight:400;font-size:clamp(56px,9.4vw,156px);line-height:.88;letter-spacing:-.035em}
+.page-head .desc{font-family:var(--text);font-size:19px;line-height:1.6;font-weight:300;max-width:50ch}
+
+/* ---------- Article ---------- */
+.art-head{padding:clamp(64px,8.5vw,128px) 0 clamp(44px,5vw,72px)}
+.art-head h1{font-weight:400;font-size:clamp(44px,6vw,96px);line-height:.96;letter-spacing:-.03em;max-width:18ch}
+.art-head .dek{font-family:var(--text);font-style:italic;font-weight:300;font-size:clamp(19px,1.8vw,24px);line-height:1.5;max-width:46ch}
+.art-meta{margin-top:44px}
+.art-cover figcaption{font-size:12px;line-height:1.5}
+.art-layout{grid-template-columns:180px minmax(0,720px) 180px}
+.prose{font-family:var(--text);font-size:20px;line-height:1.7;color:#24211d;font-optical-sizing:auto}
+.prose > * + *{margin-top:1.25em}
+.prose > p:first-child::first-letter{font-size:5.3em;line-height:.78;padding:.08em .1em 0 0}
+.prose h2{font-weight:500;font-size:clamp(30px,2.9vw,42px);line-height:1.08;margin-top:2.1em}
+.prose h2 + *{margin-top:.75em}
+.prose blockquote{font-weight:400;font-size:clamp(30px,3.1vw,44px);line-height:1.14;padding:36px 0 32px}
+.prose figcaption{font-family:var(--sans);font-size:12.5px;line-height:1.55}
+.prose li + li{margin-top:.5em}
+.author-box{background:var(--stone);padding:36px}
+.author-box p{font-family:var(--text);font-size:15.5px}
+.art-nav h4{font-weight:400}
+
+/* ---------- Footer ---------- */
+footer.site{padding-top:clamp(88px,10vw,140px)}
+footer li a{font-size:14px}
+.foot-about{font-family:var(--text);font-size:15.5px;line-height:1.65}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  :root{--header-h:104px}
+  .masthead,header.site.scrolled .masthead{height:60px}
+  .issue-mini{display:none}
+  .head-left,.head-right{gap:10px}
+  nav.primary{display:block}
+  nav.primary ul{justify-content:flex-start;justify-content:safe center;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;height:44px;gap:28px;padding:0 var(--gutter);-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+  nav.primary ul::-webkit-scrollbar{display:none}
+  nav.primary li{flex:none}
+  nav.primary a{white-space:nowrap;font-size:10.5px}
+  .featured{grid-template-columns:1fr}
+  .card.big .media{aspect-ratio:3/2}
+  .card.row{grid-template-columns:minmax(0,.42fr) minmax(0,1fr)}
+}
+@media (max-width:640px){
+  :root{--gutter:22px;--section:84px}
+  body{font-size:15.5px}
+  .topbar .wrap{height:30px}
+  .sub-btn{display:none}
+  .hero{height:calc(100svh - var(--header-h) - 30px);min-height:540px}
+  .hero h1{font-size:clamp(52px,15vw,76px)}
+  .hero-side p{font-size:16px}
+  .sec-head h2{font-size:clamp(36px,10.5vw,52px)}
+  .manifesto p{font-size:clamp(26px,7.4vw,34px)}
+  .grid{gap:56px}
+  .card .media,.card.big .media,.card.wide .media{aspect-ratio:4/3}
+  .card.row{grid-template-columns:104px minmax(0,1fr);gap:18px}
+  .card.row .media{aspect-ratio:1/1}
+  .card h3{font-size:25px}
+  .card.big h3{font-size:clamp(34px,9vw,44px)}
+  .card.row h3{font-size:20px;margin-top:8px}
+  .card .byline{margin-top:16px;padding-top:12px}
+  .card.row .byline{margin-top:8px;padding-top:0}
+  .card p.excerpt,.card.big p.excerpt{font-size:16px}
+  .cat-tile .media{aspect-ratio:4/3}
+  .page-head{padding:60px 0 40px}
+  .page-head h1{font-size:clamp(52px,15vw,80px)}
+  .page-head .desc{font-size:17px}
+  .art-head h1{font-size:clamp(38px,10.5vw,54px)}
+  .art-head .dek{font-size:18.5px}
+  .art-cover .media{aspect-ratio:4/3}
+  .prose{font-size:18px;line-height:1.68}
+  .prose blockquote{font-size:28px}
+  .sr-item{grid-template-columns:88px 1fr}
+  .author-box{padding:26px}
+}
+
+/* ---------- Asset Store ---------- */
+.store-empty{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:end;padding:clamp(32px,5vw,72px);background:var(--stone);margin-bottom:clamp(72px,9vw,140px)}
+.store-empty h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.2vw,64px);line-height:.98;letter-spacing:-.025em;margin-top:16px;max-width:14ch}
+.store-empty p{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink-3);max-width:46ch;margin-bottom:28px}
+.shelf + .shelf{margin-top:clamp(80px,10vw,150px)}
+.shelf .sec-head > .eyebrow{padding-bottom:10px;white-space:nowrap}
+.shelf-lead{font-family:var(--text);font-size:19px;line-height:1.55;font-weight:300;color:var(--ink-3);max-width:52ch;margin:-12px 0 clamp(36px,4vw,60px)}
+.slot-grid,.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(40px,4vw,64px) var(--col-gap)}
+.product-grid{margin-bottom:clamp(56px,6vw,90px)}
+.slot-frame{position:relative;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;border:1px dashed var(--line-2);color:var(--warm-2);transition:border-color .4s var(--ease),color .4s var(--ease)}
+.slot-frame{background:repeating-linear-gradient(0deg,transparent 0 23px,rgba(138,123,106,.07) 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,rgba(138,123,106,.07) 23px 24px),var(--paper-2)}
+.slot-frame svg{width:clamp(48px,4.6vw,68px);height:auto;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linejoin:round}
+.slot-frame em{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--warm)}
+.slot-tag{position:absolute;top:12px;left:12px;font-size:9.5px;letter-spacing:.22em;font-weight:500;color:var(--ink-2);padding:5px 9px;border:1px solid var(--line-2);border-radius:100px;background:var(--paper)}
+.slot:hover .slot-frame{border-color:var(--warm);color:var(--warm)}
+.slot-body{padding-top:18px}
+.slot h3,.product h3{font-family:var(--serif);font-weight:500;font-size:clamp(23px,1.9vw,29px);line-height:1.06;letter-spacing:-.012em;margin-top:10px}
+.slot p,.product p{font-family:var(--text);font-size:15.5px;line-height:1.58;color:var(--ink-3);margin-top:10px}
+.product{display:flex;flex-direction:column}
+.product .media{aspect-ratio:4/3}
+.product-body{padding-top:18px;display:flex;flex-direction:column;flex:1}
+.product-meta{display:flex;justify-content:space-between;gap:12px}
+.product-meta .cat{color:var(--brand)}
+.product-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.product p{margin-bottom:18px}
+.product-foot strong{font-family:var(--serif);font-weight:500;font-size:22px}
+.product-foot .go{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+@media (max-width:1200px){.slot-grid,.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1024px){.store-empty{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .slot-grid,.product-grid{grid-template-columns:1fr 1fr;gap:36px 16px}
+  .slot h3,.product h3{font-size:20px}
+  .slot p,.product p{font-size:14px}
+  .slot-frame em{font-size:15px}
+  .shelf-lead{font-size:17px;margin-top:-8px}
+  .store-empty{margin-left:calc(var(--gutter) * -1);margin-right:calc(var(--gutter) * -1);padding:36px var(--gutter)}
+}
+
+/* ==========================================================
+   EDITORIAL REFINEMENT II — Dec 2026
+   Store discovery, calmer page heads, finer typographic detail
+   ========================================================== */
+.prose{hanging-punctuation:first allow-end;font-variant-numeric:oldstyle-nums proportional-nums}
+.prose p{hyphens:auto;-webkit-hyphens:auto}
+.card h3,.slot h3,.product h3,.store-tile h3{text-wrap:balance}
+.eyebrow,.chip,.crumbs,nav.primary a{font-variant-numeric:lining-nums tabular-nums}
+.media::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(20,18,16,.05);pointer-events:none}
+.hero .media::after,.newsletter .media::after,.yt-embed .media::after{display:none}
+.media.is-broken::after{box-shadow:none}
+:focus-visible{outline:1px solid var(--ink);outline-offset:5px}
+.sec-head h2{text-wrap:balance}
+/* Navigation — "New" marker on the store */
+.nav-new{display:inline-block;margin-left:7px;padding:2px 6px 1px;border:1px solid currentColor;border-radius:100px;font-size:8px;letter-spacing:.16em;line-height:1.3;vertical-align:2px;color:var(--brand)}
+.mobile-menu .nav-new{font-family:var(--sans);font-size:9px;vertical-align:8px;margin-left:10px}
+nav.primary a.active{color:var(--ink)}
+/* Store page head with an index */
+.store-head .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:clamp(30px,6vw,110px);align-items:end}
+.store-head .crumbs{grid-column:1/-1}
+.store-head h1 em{font-style:italic;color:var(--warm)}
+.store-index{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.store-index li a{display:grid;grid-template-columns:34px 1fr auto;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line-2);transition:color .3s}
+.store-index .n{font-family:var(--serif);font-style:italic;color:var(--warm);font-size:18px}
+.store-index strong{font-family:var(--serif);font-weight:500;font-size:clamp(22px,2vw,28px);line-height:1.1}
+.store-index span:last-child{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--warm)}
+.store-index li a:hover strong,.store-index li a.active strong{color:var(--warm)}
+.store-body{padding-top:clamp(48px,6vw,90px)}
+/* Home — store teaser */
+.store-strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:var(--col-gap);align-items:stretch}
+.store-intro p{font-family:var(--text);font-size:18px;line-height:1.6;font-weight:300;color:var(--ink-3);max-width:34ch;margin:18px 0 30px}
+.store-intro h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.4vw,52px);line-height:1;letter-spacing:-.025em;margin-top:16px;max-width:12ch}
+.store-tile{display:flex;flex-direction:column}
+.store-tile .slot-frame{aspect-ratio:4/3}
+.store-tile .slot-body{border-top:1px solid var(--ink);margin-top:20px;padding-top:16px}
+.store-tile h3{font-family:var(--serif);font-weight:500;font-size:clamp(26px,2.2vw,34px);line-height:1.05;letter-spacing:-.015em;margin-top:10px}
+.store-tile p{font-family:var(--text);font-size:15.5px;line-height:1.58;color:var(--ink-3);margin-top:10px}
+.store-tile .go{display:inline-block;margin-top:16px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.store-tile:hover .slot-frame{border-color:var(--warm);color:var(--warm)}
+.store-tile:hover h3{color:var(--warm)}
+@media (max-width:1024px){
+  .store-head .wrap{grid-template-columns:1fr;align-items:start}
+  .store-strip{grid-template-columns:1fr 1fr}
+  .store-intro{grid-column:1/-1}
+  .store-intro p{max-width:52ch}
+}
+@media (max-width:640px){
+  .nav-new{display:none}
+  .mobile-menu .nav-new{display:inline-block}
+  .store-strip{grid-template-columns:1fr;gap:44px}
+  .store-intro p{font-size:17px;margin-bottom:24px}
+  .store-index strong{font-size:22px}
+  .slot-grid{grid-template-columns:1fr 1fr}
+  .card .byline{flex-wrap:wrap;gap:6px}
+  .sec-head h2{overflow-wrap:anywhere}
+}
+@media (max-width:380px){.slot-grid,.product-grid{grid-template-columns:1fr}}
+.store-head .wrap{row-gap:clamp(22px,2.6vw,34px)}
+@media (max-width:640px){.shelf .sec-head > .eyebrow{grid-column:1/-1;padding-bottom:0}}
 </style>
 </head>
 <body>
@@ -902,6 +1182,7 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
       <a class="logo" href="#/" aria-label="CAGARUPA Journal home"><span class="brand-word" role="img" aria-label="CAGARUPA"></span><span class="logo-sub">Journal</span></a>
       <div class="head-right">
         <span class="issue-mini">Nº 24</span>
+        <a class="sub-btn" href="#/" data-newsletter>Subscribe</a>
         <button class="icon-btn" id="searchOpen" aria-label="Search articles">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
         </button>
@@ -969,6 +1250,7 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
         <ul>
           <li><a href="#/journal">All Stories</a></li>
           <li><a href="#/inspiration">Inspiration</a></li>
+          <li><a href="#/store">Asset Store</a></li>
           <li><a href="#/about">About</a></li>
           <li><a href="#/contact">Contact</a></li>
           <li><a href="mailto:cagarupateam@gmail.com">cagarupateam@gmail.com</a></li>
@@ -988,7 +1270,7 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
     <div class="foot-giant" aria-hidden="true"><span class="brand-word"></span></div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> CAGARUPA Journal. All rights reserved.</span>
-      <span>Imagery by the CAGARUPA studio · Set in Cormorant Garamond &amp; Inter Tight</span>
+      <span>Imagery by the CAGARUPA studio · Set in Cormorant Garamond, Newsreader &amp; Inter Tight</span>
       <a href="#top" id="footTop">Back to top ↑</a>
     </div>
   </div>
@@ -1458,6 +1740,8 @@ function viewHome(){
   ${studioBandHTML()}
 
   ${inspStripHTML()}
+
+  ${storeStripHTML()}
 
   ${newsletterHTML()}
   `;
@@ -1957,11 +2241,122 @@ function viewInspiration(topic="all"){
   </div></section>`;
 }
 
+function storeStripHTML(){
+  return `
+  <section class="section stone" aria-labelledby="storeHead"><div class="wrap">
+    <div class="sec-head reveal"><div><span class="num">05</span><h2 id="storeHead">Asset Store</h2></div><a class="link-line" href="#/store">Visit the store →</a></div>
+    <div class="store-strip">
+      <div class="store-intro reveal"><span class="eyebrow">${STORE_PRODUCTS.length ? "Now open" : "Opening soon"}</span><h3>Tools from the studio, for your own work.</h3>
+        <p>The 3D models, materials, CAD blocks and presentation boards behind CAGARUPA’s visualizations — soon available to architects, designers and students.</p>
+        <a class="btn" href="#/store">Browse the shelves <span class="arr">→</span></a></div>
+      ${Object.entries(STORE_TYPES).map(([k,v]) => {
+        const n = STORE_PRODUCTS.filter(p => p.type === k).length;
+        return `<a class="store-tile reveal" href="#/store/${k}">
+          <div class="slot-frame"><span class="slot-tag">${k.toUpperCase()}</span>${STORE_ICONS[k]}<em>${n ? n + " available" : "Coming soon"}</em></div>
+          <div class="slot-body"><span class="eyebrow">${Object.keys(v.cats).length} shelves · ${n} ${n === 1 ? "product" : "products"}</span><h3>${esc(v.name)}</h3><p>${esc(v.lead)}</p><span class="go link-line">Explore ${esc(v.name)} →</span></div>
+        </a>`;
+      }).join("")}
+    </div>
+  </div></section>`;
+}
+
 function inspStripHTML(){
   return `
   <section class="section" aria-labelledby="inspHead"><div class="wrap">
     <div class="sec-head reveal"><div><span class="num">04</span><h2 id="inspHead">Inspiration</h2></div><a class="link-line" href="#/inspiration">All references →</a></div>
     <div class="ref-grid">${INSPIRATION.slice(0,3).map((r,i) => inspCard(r,i)).join("")}</div>
+  </div></section>`;
+}
+
+/* ==========================================================
+   ASSET STORE — 3D & 2D assets for sale.
+   The shelves are empty for now. To add a product, push an object
+   into STORE_PRODUCTS, for example:
+   {slug:"lawang-sewu-arch-kit", type:"3d", category:"models",
+    title:"Lawang Sewu Arch Kit", price:"Rp 250.000", format:"SKP · FBX · OBJ",
+    img:"cover-lawang-sewu", desc:"Modular colonial arcade pieces.",
+    url:"https://your-checkout-link"}   // url optional: without it, "Order" opens an email
+   type: "3d" or "2d" · category: a key of STORE_TYPES[type].cats · img: a key of STUDIO_IMG
+   ========================================================== */
+const STORE_PRODUCTS = [];
+const STORE_ICONS = {
+  "3d":'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 56 19v26L32 58 8 45V19z"/><path d="M8 19l24 13 24-13M32 32v26"/></svg>',
+  "2d":'<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48"/><path d="M8 30h22V8M30 30v26M30 42h26"/><path d="M40 30a10 10 0 0 1 10-10" stroke-dasharray="2 3"/></svg>'
+};
+const STORE_TYPES = {
+  "3d":{name:"3D Assets", lead:"Models, materials and scenes, ready for SketchUp, Blender, Enscape, Twinmotion and D5 Render.",
+    cats:{
+      models:{t:"Heritage Models", d:"Colonial façades, arcades, columns and details, reconstructed from CAGARUPA research."},
+      furniture:{t:"Furniture & Objects", d:"Indonesian contemporary furniture, lighting and décor for interior scenes."},
+      materials:{t:"Materials & Textures", d:"Tileable PBR materials: terrazzo, teak, batik-inspired tiles, stone and render."},
+      scenes:{t:"Scenes & Kits", d:"Complete, lit interior and exterior scenes for visualization and animation."}
+    }},
+  "2d":{name:"2D Assets", lead:"Drawing resources for CAD and presentation boards, prepared for AutoCAD, Photoshop and Illustrator.",
+    cats:{
+      cad:{t:"CAD Blocks", d:"Plans, elevations and sections of furniture, fixtures and heritage details."},
+      boards:{t:"Presentation Boards", d:"Layered poster and portfolio templates in the CAGARUPA editorial style."},
+      entourage:{t:"Entourage & Cut-outs", d:"People, planting and objects for collage-style architectural images."},
+      graphics:{t:"Signage & Graphics", d:"Wayfinding pictograms, symbols and drawing annotations."}
+    }}
+};
+
+function productCard(p){
+  const t = STORE_TYPES[p.type] || {name:p.type, cats:{}}, cat = (t.cats[p.category] || {}).t || "";
+  const href = p.url || `mailto:${STUDIO.email}?subject=${encodeURIComponent("Order: " + p.title)}`;
+  return `<a class="product hover-zoom reveal" href="${href}"${p.url ? ' target="_blank" rel="noopener"' : ""}>
+    ${p.img ? img(p.img, p.title, {w:800, sizes:"(max-width:640px) 100vw, 25vw", label:p.title}) : `<div class="media slot-frame">${STORE_ICONS[p.type] || ""}</div>`}
+    <div class="product-body">
+      <div class="product-meta"><span class="eyebrow cat">${esc(t.name)}${cat ? " · " + esc(cat) : ""}</span>${p.format ? `<span class="eyebrow">${esc(p.format)}</span>` : ""}</div>
+      <h3>${esc(p.title)}</h3>
+      ${p.desc ? `<p>${esc(p.desc)}</p>` : ""}
+      <div class="product-foot"><strong>${esc(p.price || "")}</strong><span class="go">${p.url ? "Buy" : "Order"} →</span></div>
+    </div>
+  </a>`;
+}
+
+function viewStore(type="all"){
+  if (type !== "all" && !STORE_TYPES[type]) return viewNotFound();
+  setMeta({title:"Asset Store", desc:"3D and 2D architectural assets by CAGARUPA — models, materials, CAD blocks and presentation resources.", url:"#/store"});
+  const notify = `mailto:${STUDIO.email}?subject=${encodeURIComponent("Asset Store — notify me")}&body=${encodeURIComponent("Please let me know when the CAGARUPA Asset Store opens. I am interested in: ")}`;
+  const shelves = Object.entries(STORE_TYPES).filter(([k]) => type === "all" || type === k);
+  return `
+  <section class="page-head store-head"><div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span>/</span>${type === "all" ? `<span>Asset Store</span>` : `<a href="#/store">Asset Store</a><span>/</span><span>${STORE_TYPES[type].name}</span>`}</nav>
+    <div><h1>Asset <em>Store</em></h1>
+    <p class="desc">3D and 2D assets from the CAGARUPA studio — the models, materials and drawing resources behind our visualizations, prepared for architects, interior designers and students.</p></div>
+    <ul class="store-index" aria-label="Store sections">${Object.entries(STORE_TYPES).map(([k,v],i) => `<li><a class="${type===k?"active":""}" href="#/store/${k}"><span class="n">${String(i+1).padStart(2,"0")}</span><strong>${esc(v.name)}</strong><span>${Object.keys(v.cats).length} shelves</span></a></li>`).join("")}</ul>
+  </div></section>
+  <section class="section store-body"><div class="wrap">
+    <div class="filters" aria-label="Filter assets">
+      <a class="chip ${type==="all"?"active":""}" href="#/store">All · ${STORE_PRODUCTS.length}</a>
+      ${Object.entries(STORE_TYPES).map(([k,v]) => `<a class="chip ${type===k?"active":""}" href="#/store/${k}">${v.name} · ${STORE_PRODUCTS.filter(p => p.type === k).length}</a>`).join("")}
+    </div>
+    ${STORE_PRODUCTS.filter(p => type === "all" || p.type === type).length ? "" : `
+    <div class="store-empty reveal">
+      <div><span class="eyebrow">Opening soon</span><h2>The shelves are being stocked.</h2></div>
+      <div><p>There are no products in the store yet. We are preparing the first collection of 3D and 2D assets — leave your email and we will tell you when it opens.</p>
+      <a class="btn" href="${notify}">Notify me <span class="arr">→</span></a></div>
+    </div>`}
+    ${shelves.map(([k,v], si) => {
+      const items = STORE_PRODUCTS.filter(p => p.type === k);
+      return `<div class="shelf">
+        <div class="sec-head reveal"><div><span class="num">${String(si+1).padStart(2,"0")}</span><h2>${v.name}</h2></div><span class="eyebrow">${items.length} ${items.length === 1 ? "product" : "products"}</span></div>
+        <p class="shelf-lead reveal">${esc(v.lead)}</p>
+        ${items.length ? `<div class="product-grid">${items.map(productCard).join("")}</div>` : ""}
+        <div class="slot-grid">${Object.entries(v.cats).map(([ck,c]) => {
+          const n = items.filter(p => p.category === ck).length;
+          return `<article class="slot reveal">
+            <div class="slot-frame"><span class="slot-tag">${k.toUpperCase()}</span>${STORE_ICONS[k]}<em>${n ? n + " available" : "Coming soon"}</em></div>
+            <div class="slot-body"><span class="eyebrow">${n} ${n === 1 ? "product" : "products"}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></div>
+          </article>`;
+        }).join("")}</div>
+      </div>`;
+    }).join("")}
+  </div></section>
+  <section class="section stone"><div class="wrap ref-suggest reveal">
+    <div><span class="eyebrow">Custom assets</span><h2>Need a model or drawing made to order?</h2></div>
+    <div><p>CAGARUPA reconstructs heritage buildings, furniture and details in 3D, and prepares CAD and presentation drawings on commission.</p>
+    <a class="btn" href="#/contact">Commission an asset <span class="arr">→</span></a></div>
   </div></section>`;
 }
 
@@ -2045,9 +2440,9 @@ sResults.addEventListener("click", e => { if (e.target.closest("a")) closeSearch
 /* ==========================================================
    NAVIGATION & MOBILE MENU
    ========================================================== */
-const NAV = [{href:"#/", label:"Home"}, ...CATEGORIES.map(c => ({href:"#/category/"+c.slug, label:c.name})), {href:"#/inspiration", label:"Inspiration"}, {href:"#/about", label:"About"}, {href:"#/contact", label:"Contact"}];
-$("#primaryNav").innerHTML = NAV.filter(n => !["About","Contact"].includes(n.label)).map(n => `<li><a class="link-line" href="${n.href}">${n.label}</a></li>`).join("");
-$("#mobileNav").innerHTML = NAV.map((n,i) => `<li style="transition-delay:${.08 + i*.04}s"><a href="${n.href}">${n.label}<small>${String(i+1).padStart(2,"0")}</small></a></li>`).join("") + `<li style="transition-delay:.5s"><a href="#" data-open-search>Search<small>⌕</small></a></li>`;
+const NAV = [{href:"#/", label:"Home"}, ...CATEGORIES.map(c => ({href:"#/category/"+c.slug, label:c.name})), {href:"#/inspiration", label:"Inspiration"}, {href:"#/store", label:"Asset Store"}, {href:"#/about", label:"About"}, {href:"#/contact", label:"Contact"}];
+$("#primaryNav").innerHTML = NAV.filter(n => !["About","Contact"].includes(n.label)).map(n => `<li><a class="link-line" href="${n.href}">${n.label}${n.href === "#/store" ? '<sup class="nav-new">New</sup>' : ""}</a></li>`).join("");
+$("#mobileNav").innerHTML = NAV.map((n,i) => `<li style="transition-delay:${.08 + i*.04}s"><a href="${n.href}"><span>${n.label}${n.href === "#/store" ? '<sup class="nav-new">New</sup>' : ""}</span><small>${String(i+1).padStart(2,"0")}</small></a></li>`).join("") + `<li style="transition-delay:.5s"><a href="#" data-open-search>Search<small>⌕</small></a></li>`;
 $("#footCats").innerHTML = CATEGORIES.map(c => `<li><a href="#/category/${c.slug}">${c.name}</a></li>`).join("");
 
 const menu = $("#mobileMenu"), menuBtn = $("#menuOpen");
@@ -2164,6 +2559,7 @@ function route(){
   else if (parts[0] === "category") html = viewCategory(parts[1]);
   else if (parts[0] === "article") html = viewArticle(parts[1]);
   else if (parts[0] === "inspiration") html = viewInspiration(parts[1] || "all");
+  else if (parts[0] === "store") html = viewStore(parts[1] || "all");
   else if (parts[0] === "about") html = viewAbout();
   else if (parts[0] === "contact") html = viewContact();
   else if (parts[0] === "search") html = viewSearch(decodeURIComponent(parts.slice(1).join("/")));
