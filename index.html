@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CAGARUPA Journal — Architecture & Interior Design Editorial</title>
-<meta name="description" content="CAGARUPA Journal is an independent editorial publication on contemporary architecture, interior design, materials, furniture and design technology.">
-<meta name="keywords" content="architecture, interior design, tropical architecture, Balinese interior, sustainable materials, minimalist design, furniture, lighting design, design technology">
+<meta name="description" content="CAGARUPA Journal — architecture, interior design and architectural animation by CAGARUPA, a studio retelling the stories of Indonesia’s heritage buildings.">
+<meta name="keywords" content="CAGARUPA, architectural animation, heritage buildings, interior design, architecture visualization, Pos Bloc Surabaya, Lawang Sewu, Gelora Bung Karno, Benoa Cruise Terminal">
 <meta name="author" content="CAGARUPA Journal Editorial">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#4B392C">
@@ -15,24 +15,23 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CAGARUPA Journal">
 <meta property="og:title" content="CAGARUPA Journal — Architecture & Interior Design Editorial">
-<meta property="og:description" content="Considered stories on architecture, interiors, materials, furniture and the technology shaping how we build.">
+<meta property="og:description" content="CAGARUPA Journal — architecture, interior design and architectural animation by CAGARUPA, a studio retelling the stories of Indonesia’s heritage buildings.">
 <meta property="og:url" content="https://cagarupa-journal.vercel.app/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image" content="https://i.ytimg.com/vi/Vgveel4PnTg/hqdefault.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CAGARUPA Journal — Architecture & Interior Design Editorial">
-<meta name="twitter:description" content="Considered stories on architecture, interiors, materials, furniture and design technology.">
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:description" content="CAGARUPA Journal — architecture, interior design and architectural animation by CAGARUPA, a studio retelling the stories of Indonesia’s heritage buildings.">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/Vgveel4PnTg/hqdefault.jpg">
 
 <!-- Favicon (inline SVG) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%234B392C'/%3E%3Cpath d='M24 17v30l25-15z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%234B392C'/%3E%3Cpath d='M24 17v30l25-15z' fill='%23fff'/%3E%3C/svg%3E">
 
 <!-- Performance -->
-<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -965,7 +964,7 @@ header.site.scrolled .logo .brand-word{width:clamp(130px,10vw,156px)}
     <div class="foot-giant" aria-hidden="true"><span class="brand-word"></span></div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> CAGARUPA Journal. All rights reserved.</span>
-      <span>Photography via Unsplash &amp; the CAGARUPA studio · Set in Cormorant Garamond &amp; Inter Tight</span>
+      <span>Imagery by the CAGARUPA studio · Set in Cormorant Garamond &amp; Inter Tight</span>
       <a href="#top" id="footTop">Back to top ↑</a>
     </div>
   </div>
@@ -989,32 +988,18 @@ Object.assign(STUDIO_IMG, RENDERS);
    ========================================================== */
 const CATEGORIES = [
   {slug:"architecture", name:"Architecture", img:"catArchitecture", credit:"Lawang Sewu colonnade, Semarang — 3D reconstruction by CAGARUPA",
-   desc:"Buildings, places and the ideas behind them — from tropical houses to civic landmarks, examined through climate, culture and craft."},
+   desc:"Buildings and places reconstructed and visualized by CAGARUPA — from Jakarta’s national stadium to contemporary residences, read through structure, material and light."},
   {slug:"interior-design", name:"Interior Design", img:"catInterior", credit:"Surabaya Central Post Office hall — 3D visualization by CAGARUPA",
    desc:"Rooms as composed experiences: proportion, texture, light and the quiet choreography of everyday living."},
   {slug:"animation", name:"Animation", img:"posterColonnade", credit:"Lawang Sewu colonnade — animation still by CAGARUPA",
-   desc:"Architectural films by CAGARUPA — heritage buildings reconstructed in 3D and retold through camera, light, narration and sound."},
-  {slug:"furniture", name:"Furniture", img:"1555041469-a586c61ea9bc",
-   desc:"Objects at the scale of the body. Ergonomics, joinery, collectible pieces and the designers who make them."},
-  {slug:"design-technology", name:"Design Technology", img:"1503387762-592deb58ef4e",
-   desc:"Computation, fabrication and performance simulation — the tools quietly reshaping how architecture is conceived and built."},
-  {slug:"inspiration", name:"Inspiration", img:"1513694203232-719a280e022f",
-   desc:"Light, shadow, travel notes and slow observations. A visual notebook for the curious practitioner."}
+   desc:"Architectural films by CAGARUPA — heritage buildings reconstructed in 3D and retold through camera, light, narration and sound."}
 ];
 
 const AUTHORS = {
-  ayu:{name:"Ayu Pramesti", role:"Contributing Writer", initials:"AP",
-       bio:"Architect and writer based between Jakarta and Ubud. She writes about a regional modernism shaped by climate, craft and community."},
-  daniel:{name:"Daniel Hartono", role:"Contributing Writer, Architecture", initials:"DH",
-       bio:"Daniel trained as a structural engineer before turning to criticism. He writes about housing, infrastructure and the tropical city."},
-  clara:{name:"Clara Weiss", role:"Contributing Writer, Interiors", initials:"CW",
-       bio:"Berlin-born, Singapore-based. Clara covers interiors, museums and hospitality design, with a weakness for well-detailed handrails."},
   usep:{name:"Usep Sopian", role:"Founder & Creative Director, CAGARUPA", initials:"US",
        bio:"Interior designer and founder of CAGARUPA, an architectural animation studio retelling the stories of Indonesia’s heritage buildings. Studied Interior Design at Institut Teknologi Sepuluh Nopember (ITS), Surabaya."},
   cagarupa:{name:"CAGARUPA Studio", role:"Architectural Animation Studio", initials:"C",
-       bio:"Usep Sopian, Regina Eliza Novitasari and Moh. Farhan Hardiansyah — an architectural animation studio retelling the stories of Indonesia’s heritage buildings."},
-  reza:{name:"Reza Mahendra", role:"Materials & Technology Writer", initials:"RM",
-       bio:"Reza researches low-carbon materials and digital fabrication, and teaches a design studio on building with bamboo and earth."}
+       bio:"Usep Sopian, Regina Eliza Novitasari and Moh. Farhan Hardiansyah — an architectural animation studio retelling the stories of Indonesia’s heritage buildings."}
 };
 
 /* Content block legend: ["p", text] paragraph · ["h", text] subhead · ["q", text] pull quote · ["img", unsplashId, caption] · ["ul", [items]] */
@@ -1047,7 +1032,7 @@ const ARTICLES = [
   excerpt:"A profile and site animation that brings the heritage PTPN XI building in Surabaya to life for institutional communication.",
   category:"animation", author:"cagarupa", date:"2026-12-04",
   video:{id:"pcNiSXQCKg4", url:"https://youtu.be/pcNiSXQCKg4?si=KOJdztz96v5U61TK", title:"Arsitektur Heritage Gedung PTPN XI Surabaya", channel:"Anima Xplain ITS"},
-  img:"yt:pcNiSXQCKg4", alt:"Still from the PTPN XI Surabaya heritage architecture animation",
+  img:"ptpn", alt:"The PTPN XI building, Surabaya — still from CAGARUPA’s heritage animation",
   location:"Surabaya, East Java", tags:["Animation","Heritage","Institutional","Surabaya"],
   body:[
     ["p","Heritage offices are some of the most overlooked buildings in Indonesian cities. Used every day, they are rarely seen as architecture at all. CAGARUPA’s animation of the PTPN XI building in Surabaya sets out to change that, presenting the building and its site as a place with history, character and craft."],
@@ -1216,212 +1201,6 @@ const ARTICLES = [
     ["h","From day into night"],
     ["p","Rendering the same view at different hours shows how the architecture of light shapes the experience of a room. By day, the courtyard and the sky set the mood; by night, the ribbon pendant, the cove lighting and the illuminated courtyard take over, turning the dining room into an intimate, glowing space."]
   ]
-},
-{
-  slug:"contemporary-tropical-architecture",
-  title:"Contemporary Tropical Architecture: Building for Shade, Breeze and Rain",
-  dek:"A new generation of architects across Southeast Asia is rejecting the sealed glass box in favour of deep eaves, porous walls and rooms that breathe.",
-  excerpt:"Deep overhangs, cross-ventilation and porous screens are returning as the essential vocabulary of a climate-literate tropical modernism.",
-  category:"architecture", author:"daniel", date:"2026-11-28", featured:true,
-  img:"1600596542815-ffad4c1539a9", alt:"Contemporary tropical villa with deep overhanging roof and pool at dusk",
-  location:"Southeast Asia", tags:["Tropical Modernism","Passive Design","Climate","Residential"],
-  body:[
-    ["p","In the humid belt that circles the equator, the most sophisticated piece of environmental technology is still the roof. Long before air-conditioning, builders across the archipelago understood that a generous overhang, lifted high on slender posts, could do more for comfort than any mechanical system: it throws shade across the walls, sheds monsoon rain far from the foundations, and draws warm air upward and out."],
-    ["p","Today, that inherited intelligence is being rediscovered — not as nostalgia, but as a rigorous response to rising temperatures and energy costs. Across Indonesia, Malaysia, Vietnam and Sri Lanka, contemporary practices are producing houses that feel less like enclosures and more like shaded landscapes."],
-    ["h","The roof as primary architecture"],
-    ["p","The defining gesture of the new tropical house is a roof that extends well beyond the line of the walls, often by two metres or more. Beneath it, the plan loosens. Living spaces become verandas; corridors become breezeways. Thresholds between inside and outside are marked not by glass but by changes in floor level, timber screens or a shift from polished concrete to raw stone."],
-    ["q","The goal is not to keep the climate out, but to invite in only the parts of it we want — the breeze, the filtered light, the sound of rain."],
-    ["h","Porosity and cross-ventilation"],
-    ["p","Where the modernist villa relied on sealed façades, tropical architecture favours porosity. Single-room-deep plans allow air to pass straight through. Operable louvres, perforated brick screens — the Indonesian roster block is enjoying a remarkable revival — and high clerestory openings create a stack effect that keeps interiors several degrees cooler than the street."],
-    ["img","1600047509807-ba8f99d2cdde","Generous glazing set deep beneath a projecting roof plane, shielding the interior from direct sun."],
-    ["h","Material honesty in a humid climate"],
-    ["p","Materials, too, are chosen for how they behave in heat and moisture. Lime plaster lets walls breathe; terracotta and natural stone carry thermal mass; plantation teak and treated bamboo weather gracefully rather than failing abruptly. The result is architecture that ages in step with its garden, acquiring patina rather than looking tired."],
-    ["p","What unites the best of this work is a refusal to treat climate as a problem to be engineered away. Instead, shade, breeze and rain become the very material of the design — and the most persuasive argument for a modernism that truly belongs to the tropics."]
-  ]
-},
-{
-  slug:"balinese-contemporary-interior",
-  title:"Balinese Contemporary Interior: Ritual, Craft and Quiet Luxury",
-  dek:"How designers in Bali are translating centuries-old spatial rituals into calm, pared-back interiors without falling into resort cliché.",
-  excerpt:"Beyond the resort aesthetic, a refined Balinese interior language is emerging — grounded in hand-carved timber, volcanic stone and the island’s sacred geometry.",
-  category:"interior-design", author:"ayu", date:"2026-11-21", featured:true,
-  img:"1600210492486-724fe5c67fb0", alt:"Warm minimalist living room with natural timber, linen and soft daylight",
-  location:"Bali, Indonesia", tags:["Bali","Craft","Natural Materials","Hospitality"],
-  body:[
-    ["p","Bali has long been shorthand for a certain kind of interior: thatched roofs, carved doors, frangipani floating in stone basins. It is an image so successful that it has been exported to hotel lobbies from Dubai to Miami. Yet on the island itself, a quieter and far more interesting design culture is taking shape."],
-    ["p","A cohort of Balinese and Indonesian designers is returning to the principles beneath the postcard — the orientation of rooms toward the mountain, the hierarchy of compound pavilions, the reverence for handwork — and expressing them through a restrained, contemporary vocabulary."],
-    ["h","Sacred orientation, modern plan"],
-    ["p","Traditional Balinese compounds are organised by the Asta Kosala Kosali, a set of principles that relates each building to the body, the cardinal directions and the sacred axis between mountain and sea. Contemporary interiors increasingly borrow this logic: sleeping spaces turned toward Gunung Agung, kitchens placed toward the seaward side, and courtyards that act as the true living room."],
-    ["q","Luxury here is not about abundance. It is about the time a craftsman spent on a single joint, and the silence of a room that knows exactly where it sits."],
-    ["h","The return of the hand"],
-    ["p","Carving, weaving and stonework remain the island’s great strengths, but they are deployed with new discipline. Instead of ornament covering every surface, a single hand-carved panel in suar wood might anchor an otherwise bare wall. Paras stone — the soft, grey volcanic tuff used in temples — appears as a monolithic basin or a textured feature wall rather than decorative trim."],
-    ["img","1586023492125-27b2c045efd7","A calm palette of linen, timber and stone allows a few handcrafted objects to take centre stage."],
-    ["h","A palette from the landscape"],
-    ["ul",["Paras and batu candi volcanic stone for walls and basins","Recycled ironwood (ulin) and teak for floors and joinery","Hand-loomed endek and ikat textiles in muted natural dyes","Alang-alang thatch and woven rattan for acoustic softness"]],
-    ["p","The effect is an interior that feels unmistakably of its place without performing it. It is a lesson that reaches well beyond Bali: authenticity comes from understanding why a tradition exists, not from copying what it looks like."]
-  ]
-},
-{
-  slug:"sustainable-material-exploration",
-  title:"Sustainable Material Exploration: Beyond Concrete and Steel",
-  dek:"Mycelium panels, rammed earth, engineered bamboo and lime-hemp — a field guide to the materials architects are testing in the race to cut embodied carbon.",
-  excerpt:"As embodied carbon becomes the defining metric of responsible design, architects are testing a new palette of bio-based and earthen materials.",
-  category:"design-technology", author:"reza", date:"2026-11-14", featured:true,
-  img:"1487958449943-2429e8be8625", alt:"White sculptural building façade with repeating curved forms against blue sky",
-  location:"Global", tags:["Embodied Carbon","Bio-materials","Bamboo","Rammed Earth"],
-  body:[
-    ["p","For most of the past century, architecture’s environmental conversation focused on operational energy — the power needed to heat, cool and light a building once it is occupied. That calculus has shifted. As grids decarbonise and buildings grow more efficient, the carbon locked into materials themselves now accounts for a growing share of a project’s lifetime footprint."],
-    ["p","Cement production alone is responsible for roughly eight percent of global CO₂ emissions. Unsurprisingly, the most ambitious studios are now treating material selection as a primary design decision rather than a late-stage specification."],
-    ["h","Earth, reconsidered"],
-    ["p","Rammed earth and compressed earth blocks are among the oldest building technologies on the planet, and they are enjoying a sophisticated revival. Stabilised with small quantities of lime rather than cement, earthen walls offer exceptional thermal mass, regulate humidity naturally and can be returned to the ground at the end of their life."],
-    ["h","Engineered bamboo"],
-    ["p","In the tropics, bamboo has emerged as a credible structural material. Fast-growing species such as Dendrocalamus asper reach harvestable maturity in three to five years and sequester carbon rapidly. Laminated and cross-laminated bamboo products now achieve strength values comparable to structural timber, opening the door to multi-storey construction."],
-    ["q","The question is no longer whether bio-based materials can perform. It is whether our codes, supply chains and imaginations can keep up with them."],
-    ["img","1600607687939-ce8a6c25118c","Natural finishes — timber, plaster and stone — bring warmth while dramatically lowering embodied carbon."],
-    ["h","Growing a building"],
-    ["p","Perhaps the most radical experiments involve materials that are grown rather than manufactured. Mycelium — the root network of fungi — can be cultivated on agricultural waste to form lightweight acoustic and insulating panels. Hempcrete, a mix of hemp hurd and lime binder, continues to absorb carbon as it cures."],
-    ["p","None of these materials is a silver bullet. Each demands new detailing, new testing and new forms of craft knowledge. But together they point toward an architecture that treats the planet’s resources as a cycle rather than a mine."]
-  ]
-},
-{
-  slug:"minimalist-residential-design",
-  title:"Minimalist Residential Design: The Discipline of Less",
-  dek:"True minimalism is not an absence of things but an abundance of intention. Inside the houses proving that restraint can be deeply warm.",
-  excerpt:"Minimalism is often mistaken for coldness. The finest residential work shows how restraint, proportion and light can create profoundly warm homes.",
-  category:"architecture", author:"ayu", date:"2026-11-07",
-  img:"1600585154340-be6161a56a0c", alt:"Minimalist modern house with white volumes, large glazing and landscaped garden",
-  location:"Residential", tags:["Minimalism","Residential","Proportion","Light"],
-  body:[
-    ["p","Few words in design have been so thoroughly misunderstood as minimalism. In popular imagination it suggests white walls, empty rooms and a slightly anxious tidiness. Yet the architects who practise it most convincingly describe something very different: a process of removing everything that distracts from the essential qualities of a space — its proportion, its light and the way it frames a life."],
-    ["h","Proportion before decoration"],
-    ["p","When ornament is stripped away, proportion becomes everything. The height of a ceiling relative to the width of a room, the depth of a window reveal, the rhythm of a structural grid — these relationships carry the emotional weight that decoration once did. The best minimalist houses are often built on simple geometric ratios, giving them a sense of calm that visitors feel before they can explain it."],
-    ["q","Every element that remains must earn its place twice: once for what it does, and once for what it allows you to notice."],
-    ["h","Concealment as craft"],
-    ["p","Behind the serene surfaces lies intense technical work. Storage is built into thick walls; doors are flush and handleless; services are routed through floors and ceilings so that nothing interrupts the planes. This invisible detailing is often more expensive than ornament — the paradox of making something look effortless."],
-    ["img","1600566753190-17f0baa2a6c3","Integrated joinery and a restrained palette let daylight become the room’s principal material."],
-    ["h","Warm minimalism"],
-    ["p","The most compelling recent work rejects the clinical white box. Oak floors, lime-washed walls, travertine and linen introduce texture and warmth, while carefully placed openings choreograph sunlight across the day. The result is a minimalism that feels sheltering rather than austere — less a style than a way of paying attention."]
-  ]
-},
-{
-  slug:"museum-interior-design",
-  title:"Museum Interior Design: Choreographing Attention",
-  dek:"From daylight-filled galleries to immersive black boxes, contemporary museum interiors are designed to slow visitors down and sharpen how they see.",
-  excerpt:"The modern museum interior is a carefully choreographed sequence of compression, release and light — designed to transform how we look at art.",
-  category:"interior-design", author:"clara", date:"2026-10-30",
-  img:"1554907984-15263bfd63bd", alt:"Bright white contemporary art gallery interior with artworks on walls",
-  location:"Cultural", tags:["Museums","Galleries","Wayfinding","Daylight"],
-  body:[
-    ["p","A museum is one of the few building types in which the interior is the entire point. Its façade might attract visitors, but it is the sequence of rooms within — their proportions, their light, the pauses between them — that determines whether a visit becomes a genuine encounter with art or a hurried procession past labels."],
-    ["h","Compression and release"],
-    ["p","Designers often describe the museum journey in musical terms. A low, dim entrance compresses the visitor; a sudden double-height gallery releases them. These shifts in scale reset attention, signalling that one has left the street and entered a different mode of looking."],
-    ["q","A good gallery does not compete with the work. It disappears at exactly the moment you need it to, and reappears when you need to rest."],
-    ["h","The politics of daylight"],
-    ["p","Natural light is both a gift and a hazard. It renders colour with a richness no lamp can match, yet ultraviolet radiation damages pigments and paper. Contemporary galleries resolve this tension through baffled skylights, light-diffusing ceilings and automated louvres that admit a soft, constantly shifting glow while keeping illuminance within conservation limits."],
-    ["img","1513694203232-719a280e022f","Layered, indirect lighting shapes atmosphere while protecting sensitive objects."],
-    ["h","Rest, orientation and the bench"],
-    ["p","Some of the most thoughtful museum interiors pay as much attention to the spaces between galleries as to the galleries themselves. Windows framing a garden, generous benches and clear sightlines allow visitors to orient themselves and recover from what researchers call museum fatigue."],
-    ["p","Ultimately, the museum interior is an exercise in empathy: imagining how a tired, curious, distracted person moves through space — and designing every surface to help them see a little more clearly."]
-  ]
-},
-{
-  slug:"lighting-design-poetics-of-light",
-  title:"Lighting Design: The Poetics of Light and Shadow",
-  dek:"Light is the one material every room shares. Lighting designers explain why the darkness around a lamp matters as much as the glow.",
-  excerpt:"Good lighting is less about brightness than about contrast, rhythm and shadow. A conversation about designing with the most immaterial of materials.",
-  category:"inspiration", author:"clara", date:"2026-10-23",
-  img:"1513694203232-719a280e022f", alt:"Softly lit interior with warm pendant lamp and shadows on walls",
-  location:"Interiors", tags:["Lighting","Atmosphere","Shadow","Colour Temperature"],
-  body:[
-    ["p","Ask a lighting designer what makes a room beautiful at night and the answer is rarely about the fixtures. It is about where the light falls — and, just as importantly, where it does not. Uniform illumination, the default of offices and supermarkets, flattens space. Contrast gives it depth, intimacy and a sense of time."],
-    ["h","Layers of light"],
-    ["ul",["Ambient light establishes a soft overall level, ideally bounced off ceilings or walls rather than projected downward.","Task light concentrates illumination where hands and eyes work — a reading chair, a kitchen counter.","Accent light reveals texture and objects: a grazed stone wall, a sculpture, a shelf of books.","Decorative light — the pendant or table lamp — becomes a visual anchor and a source of warmth."]],
-    ["q","We spend so much time adding light. The real skill is knowing where to leave the shadow alone."],
-    ["h","Warmth and the circadian body"],
-    ["p","Colour temperature profoundly affects mood. Warm light around 2700 Kelvin recalls firelight and evening; cooler light above 4000 Kelvin feels alert and clinical. Tunable LED systems now allow interiors to follow the daily arc of the sun — brighter and cooler in the morning, dimmer and amber at night — supporting natural circadian rhythms."],
-    ["img","1505691938895-1758d7feb511","Low, warm sources at eye level create intimacy that overhead lighting rarely achieves."],
-    ["h","Lessons from Japan"],
-    ["p","Junichiro Tanizaki’s celebrated essay on shadows remains essential reading. His argument — that beauty lives in the gradations of darkness, in lacquer that glows only by candlelight — reminds us that lighting design is ultimately an art of restraint. The most memorable rooms are rarely the brightest."]
-  ]
-},
-{
-  slug:"furniture-and-ergonomics",
-  title:"Furniture and Ergonomics: Designing for the Body at Rest",
-  dek:"As homes double as offices, the science of sitting has moved from the boardroom to the living room. What makes a chair genuinely good for us?",
-  excerpt:"With work now woven into domestic life, designers are rethinking ergonomics — balancing comfort, posture and beauty in pieces built to last.",
-  category:"furniture", author:"daniel", date:"2026-10-16",
-  img:"1524758631624-e2822e304c36", alt:"Contemporary workspace with designer chairs, plants and natural light",
-  location:"Workplace & Home", tags:["Ergonomics","Seating","Workplace","Product Design"],
-  body:[
-    ["p","The human body was not designed to sit still for eight hours. Yet that is precisely what modern work asks of it. For decades, ergonomic research lived largely in the world of task chairs and corporate procurement. The great domestic migration of work has changed that, bringing questions of posture, support and movement into the most personal rooms of the house."],
-    ["h","Movement over posture"],
-    ["p","Contemporary ergonomists increasingly argue that there is no single correct sitting position. The healthiest posture, as one researcher puts it, is the next one. Good seating therefore supports a range of positions — leaning forward to write, reclining to think — and encourages small, frequent shifts in weight."],
-    ["q","A chair should not hold you in place. It should follow you."],
-    ["h","Key dimensions that matter"],
-    ["ul",["Seat height adjustable so that feet rest flat and knees sit roughly level with hips","Seat depth that leaves a few fingers’ width between the seat edge and the back of the knee","Lumbar support that meets the natural inward curve of the lower spine","Armrests that let shoulders relax rather than hunch"]],
-    ["img","1555041469-a586c61ea9bc","Lounge seating designed for domestic life balances support with softness and visual calm."],
-    ["h","Beauty as a functional requirement"],
-    ["p","In the home, an ergonomic chair must also be something we want to look at. Designers are responding with pieces in solid timber, wool upholstery and soft, organic forms that conceal sophisticated mechanisms. The best of them prove that care for the body and care for the eye are not competing demands, but the same act of attention."]
-  ]
-},
-{
-  slug:"architecture-and-technology",
-  title:"Architecture and Technology: From the Drawing Board to the Digital Twin",
-  dek:"Computational design, robotic fabrication and AI-assisted analysis are transforming practice. What changes when the building exists as data before it exists as matter?",
-  excerpt:"Parametric tools, digital twins and robotic fabrication are reshaping how architecture is conceived, tested and assembled.",
-  category:"design-technology", author:"reza", date:"2026-10-09",
-  img:"1503387762-592deb58ef4e", alt:"Architectural drawings, plans and drafting tools on a desk",
-  location:"Practice", tags:["Computational Design","BIM","Digital Fabrication","AI"],
-  body:[
-    ["p","For most of architectural history, the drawing was the building’s first body. Plans, sections and elevations, drawn by hand, translated an idea into instructions a builder could follow. Over the past three decades that relationship has quietly inverted. Today, buildings increasingly exist first as rich digital models — databases of geometry, materials and performance — from which drawings are merely extracted."],
-    ["h","Designing with performance"],
-    ["p","Computational tools allow architects to test daylight, airflow, structural behaviour and energy use from the earliest sketches. Rather than designing a form and then checking whether it works, designers can let environmental data actively shape it — orienting louvres to the sun path or tuning a roof to channel prevailing breezes."],
-    ["q","The computer does not replace judgement. It multiplies the number of questions we can afford to ask before we pour concrete."],
-    ["h","From file to factory"],
-    ["p","Digital fabrication closes the gap between model and making. CNC routers cut timber joinery directly from design files; robotic arms lay brick in complex patterns; 3D-printed formwork enables concrete shapes that would once have been prohibitively expensive. Prefabrication in controlled factory conditions also reduces waste and improves quality."],
-    ["img","1511818966892-d7d671e672a2","Complex geometries become buildable when design data flows directly to fabrication."],
-    ["h","The digital twin"],
-    ["p","Once completed, a building can retain a living digital counterpart fed by sensors — tracking occupancy, temperature, energy use and maintenance needs. These digital twins promise buildings that learn and adapt over decades."],
-    ["p","Yet the most thoughtful practitioners remain cautious. Technology is extraordinary at optimising what we can measure. Architecture must still care for what we cannot: memory, delight and the quiet dignity of a well-made place."]
-  ]
-},
-{
-  slug:"terrazzo-timber-and-lime-finishes",
-  title:"Terrazzo, Timber and Lime: The Renaissance of Tactile Finishes",
-  dek:"After years of glossy, uniform surfaces, designers are reaching for finishes that reward touch, show the hand and grow better with age.",
-  excerpt:"Lime plaster, terrazzo and oiled timber are leading a return to surfaces that feel as good as they look — and age gracefully.",
-  category:"interior-design", author:"clara", date:"2026-10-02",
-  img:"1600607687939-ce8a6c25118c", alt:"Interior with natural stone, timber and plaster finishes in warm neutral tones",
-  location:"Interiors", tags:["Finishes","Terrazzo","Lime Plaster","Patina"],
-  body:[
-    ["p","Run a hand along a wall finished in lime plaster and you feel something a painted surface rarely offers: depth. Subtle undulations, soft variations in tone and a faint mineral coolness give the surface a presence that changes throughout the day as light moves across it."],
-    ["h","Why texture matters now"],
-    ["p","Part of the appeal is a reaction against screens. Our days are spent touching glass; our homes increasingly offer the counterpoint. Tactile finishes engage senses that digital life neglects, and they carry visible evidence of the people who made them."],
-    ["h","Three finishes worth knowing"],
-    ["ul",["Lime plaster and tadelakt — breathable, naturally antibacterial and luminous when polished.","Terrazzo — once a way to use marble offcuts, now reimagined with recycled glass, local aggregates and bold colour.","Oiled and soaped timber — finishes that soak into the grain rather than sealing it, and can be renewed indefinitely."]],
-    ["q","A finish that cannot be repaired will eventually be replaced. A finish that can be repaired becomes a record of the life lived around it."],
-    ["img","1618221195710-dd6b41faaea6","Matte, mineral surfaces soften light and give rooms a sense of permanence."],
-    ["p","The most compelling argument for these materials is longevity. Surfaces that patinate rather than degrade stay in place for decades, avoiding the waste of constant refurbishment. In that sense, beauty and sustainability converge in the simple act of choosing something that gets better with time."]
-  ]
-},
-{
-  slug:"courtyard-house-inspiration",
-  title:"The Courtyard House: An Ancient Plan for a Hotter Century",
-  dek:"From Roman atria to Javanese pendopo to Marrakech riads, the courtyard is architecture’s most enduring answer to climate and privacy.",
-  excerpt:"Courtyard houses offer shade, ventilation and privacy in dense cities — lessons more relevant than ever as the planet warms.",
-  category:"inspiration", author:"ayu", date:"2026-09-25",
-  img:"1600047509807-ba8f99d2cdde", alt:"Modern house with internal garden, glazing and soft evening light",
-  location:"Global", tags:["Courtyards","Typology","Urban Housing","Climate"],
-  body:[
-    ["p","Few architectural ideas have travelled as far, or lasted as long, as the courtyard. It appears in Roman villas and Chinese siheyuan, in Andalusian patios and Javanese compounds. Wherever summers are long and cities are dense, people have turned their houses inward around a private piece of sky."],
-    ["h","A microclimate of one’s own"],
-    ["p","A courtyard works as a small climate machine. Shaded by the surrounding walls, its floor stays cooler than the street; at night, cool air settles into it and flows into adjacent rooms. Add water and planting, and evaporation lowers temperatures further. The principle is so effective that contemporary architects are reviving it in projects from Ahmedabad to Jakarta."],
-    ["q","The courtyard gives every room two things a city rarely offers: a view of the sky and a moment of silence."],
-    ["h","Privacy without isolation"],
-    ["p","Socially, the courtyard negotiates a delicate balance. It turns a closed face to the street while opening every room to light and air within. Families can live with doors open, children can play safely, and the boundary between indoors and outdoors dissolves."],
-    ["img","1600596542815-ffad4c1539a9","Water, planting and generous glazing turn the inner court into the true heart of the home."],
-    ["p","As cities grow hotter and denser, the courtyard offers a compelling model for compact, low-energy housing — proof that some of the most advanced ideas in architecture are also among the oldest."]
-  ]
 }
 ];
 
@@ -1440,7 +1219,7 @@ const readTime = a => Math.max(3, Math.ceil(wordCount(a) / 200));
 const storyCount = slug => { const n = ARTICLES.filter(a => a.category === slug).length; return n + (n === 1 ? " story" : " stories"); };
 const SITE_URL = "https://cagarupa-journal.vercel.app/";
 
-/* Responsive, lazy Unsplash image with graceful fallback */
+/* Responsive image with graceful fallback */
 function img(id, alt, {w=1200, sizes="100vw", eager=false, label=""}={}){
   if (STUDIO_IMG[id]) return localImg(id, alt, {label, sizes, eager});
   if (String(id).startsWith("yt:")){
@@ -1470,11 +1249,11 @@ function cardHTML(a, variant="", opts={}){
 function shareImage(id){
   if (id && String(id).startsWith("yt:")) return `https://i.ytimg.com/vi/${id.slice(3)}/hqdefault.jpg`;
   if (id && STUDIO_IMG[id] && STUDIO_IMG[id].file) return SITE_URL + STUDIO_IMG[id].src;
-  return `https://images.unsplash.com/photo-${(id && !STUDIO_IMG[id]) ? id : "1600596542815-ffad4c1539a9"}?auto=format&fit=crop&w=1200&h=630&q=80`;
+  return "https://i.ytimg.com/vi/Vgveel4PnTg/hqdefault.jpg";
 }
 function setMeta({title, desc, image, url}){
   document.title = title ? `${title} — CAGARUPA Journal` : "CAGARUPA Journal — Architecture & Interior Design Editorial";
-  const d = desc || "CAGARUPA Journal is an independent editorial publication on contemporary architecture, interior design, materials, furniture and design technology.";
+  const d = desc || "CAGARUPA Journal — architecture, interior design and architectural animation by CAGARUPA, a studio retelling the stories of Indonesia’s heritage buildings.";
   const set = (sel, val) => { const el = $(sel); if (el) el.setAttribute("content", val); };
   set('meta[name="description"]', d);
   set('meta[property="og:title"]', document.title);
@@ -1493,9 +1272,8 @@ function setMeta({title, desc, image, url}){
 function viewHome(){
   setMeta({});
   const all = sorted();
-  const hero = artBy("contemporary-tropical-architecture");
   const feat = ARTICLES.filter(a => a.featured);
-  const quoteArt = artBy("lighting-design-poetics-of-light");
+  const quoteArt = artBy("pos-bloc-surabaya-interior");
   return `
   <section class="hero" aria-label="Cover">
     ${img("cover-lawang-sewu", "Arcaded gallery of Lawang Sewu, Semarang, with white arches, yellow brick bands and stone bases in strong sunlight", {eager:true, label:"Lawang Sewu, Semarang"})}
@@ -1535,7 +1313,7 @@ function viewHome(){
         ${cardHTML(artBy("pos-bloc-surabaya-interior"), "big tall", {w:1200, sizes:"(max-width:960px) 100vw, 58vw"})}
         <div class="stack">
           ${cardHTML(artBy("concrete-timber-residence"), "wide", {sizes:"(max-width:960px) 100vw, 40vw"})}
-          ${[artBy("balinese-contemporary-interior"), artBy("residence-interiors-marble-linen-light")].map(a => cardHTML(a, "row", {excerpt:false, w:600, sizes:"(max-width:640px) 100vw, 20vw"})).join("")}
+          ${[artBy("benoa-cruise-terminal-departure-interior"), artBy("bathroom-stone-timber-turquoise")].map(a => cardHTML(a, "row", {excerpt:false, w:600, sizes:"(max-width:640px) 100vw, 20vw"})).join("")}
         </div>
       </div>
     </div>
@@ -1574,12 +1352,12 @@ function viewHome(){
 
   <section class="section stone" aria-label="Editor’s note">
     <div class="wrap quote-band">
-      <a class="hover-zoom reveal" href="#/article/${quoteArt.slug}">${img(quoteArt.img, quoteArt.alt, {w:900, sizes:"(max-width:960px) 100vw, 50vw"})}</a>
+      <a class="hover-zoom reveal" href="#/article/${quoteArt.slug}">${img("posbloc-woven-tree", "The woven timber tree at the heart of the Pos Bloc Great Hall", {w:900, sizes:"(max-width:960px) 100vw, 50vw"})}</a>
       <div class="reveal">
         <span class="eyebrow">From the Editor’s Desk</span>
-        <blockquote style="margin-top:24px">“We spend so much time adding light. The real skill is knowing where to leave the shadow alone.”</blockquote>
+        <blockquote style="margin-top:24px">“The hall is not restored as a museum, nor emptied into a food court. It becomes a room people inhabit.”</blockquote>
         <cite>— ${esc(quoteArt.title.split(":")[0])}, by ${AUTHORS[quoteArt.author].name}</cite>
-        <div style="margin-top:36px"><a class="btn" href="#/article/${quoteArt.slug}">Read the essay <span class="arr">→</span></a></div>
+        <div style="margin-top:36px"><a class="btn" href="#/article/${quoteArt.slug}">Read the project <span class="arr">→</span></a></div>
       </div>
     </div>
   </section>
@@ -1606,7 +1384,7 @@ function studioBandHTML(){
 function newsletterHTML(){
   return `
   <section class="newsletter" id="newsletter" aria-labelledby="nlHead">
-    ${img("1518005020951-eccb494ad742", "Abstract architectural detail", {w:1800})}
+    ${img("gbk-roof-ring", "Steel roof ring of Stadion Gelora Bung Karno", {w:1800})}
     <div class="wrap">
       <div class="reveal">
         <span class="eyebrow">The Sunday Edition</span>
@@ -1658,7 +1436,7 @@ function viewCategory(slug){
   </div></section>
   <section class="cat-cover reveal" aria-label="${c.name} cover image"><div class="wrap">
     ${img(c.img, c.credit || c.name, {w:1800, sizes:"(max-width:1400px) 100vw, 1400px", label:c.name})}
-    <div class="cover-cap"><span>${esc(c.credit || c.name + " — photograph via Unsplash")}</span><span>${String(CATEGORIES.indexOf(c)+1).padStart(2,"0")} / ${String(CATEGORIES.length).padStart(2,"0")}</span></div>
+    <div class="cover-cap"><span>${esc(c.credit || c.name)}</span><span>${String(CATEGORIES.indexOf(c)+1).padStart(2,"0")} / ${String(CATEGORIES.length).padStart(2,"0")}</span></div>
   </div></section>
   <section class="section"><div class="wrap">
     <div class="filters" aria-label="Other sections">
@@ -1750,7 +1528,7 @@ function viewArticle(slug){
       <figcaption><span>Film published on YouTube by ${esc(a.video.channel)}.</span><a class="link-line" href="${a.video.url}" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption>
     </figure>` : `<figure class="art-cover wrap" style="margin:0 auto">
       ${img(a.img, a.alt, {w:1800, eager:true, sizes:"(max-width:1320px) 100vw, 1320px", label:a.title})}
-      <figcaption><span>${esc(a.alt)}.</span><span>${a.credit || (STUDIO_IMG[a.img] ? "CAGARUPA studio" : "Photograph via Unsplash")}</span></figcaption>
+      <figcaption><span>${esc(a.alt)}.</span><span>${a.credit || "CAGARUPA studio"}</span></figcaption>
     </figure>`}
 
     <div class="wrap art-layout">
@@ -2073,7 +1851,7 @@ function openSearch(){
   closeMenu();
   overlay.classList.add("open");
   document.body.style.overflow = "hidden";
-  $("#searchHint").innerHTML = `<span class="eyebrow" style="margin-right:6px">Try</span>` + ["Animation","Bali","Heritage","Light","Museum","Bamboo"].map(t => `<button class="chip" data-term="${t}">${t}</button>`).join("");
+  $("#searchHint").innerHTML = `<span class="eyebrow" style="margin-right:6px">Try</span>` + ["Animation","Heritage","Bali","Pos Bloc","Stadium","Bathroom"].map(t => `<button class="chip" data-term="${t}">${t}</button>`).join("");
   setTimeout(() => sInput.focus(), 80);
 }
 function closeSearch(){ overlay.classList.remove("open"); document.body.style.overflow = ""; }
