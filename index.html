@@ -1153,6 +1153,42 @@ nav.primary a.active{color:var(--ink)}
 @media (max-width:380px){.slot-grid,.product-grid{grid-template-columns:1fr}}
 .store-head .wrap{row-gap:clamp(22px,2.6vw,34px)}
 @media (max-width:640px){.shelf .sec-head > .eyebrow{grid-column:1/-1;padding-bottom:0}}
+/* ==========================================================
+   ARTICLE LAYOUT FIX — Dec 2026
+   The refinement layer re-declared the 3-column article grid
+   after the responsive rules, so below 1200px the text was
+   squeezed into a 180px column on the left. Restored here,
+   plus a centred, justified reading column.
+   ========================================================== */
+.art-layout{justify-content:center;justify-items:stretch}
+.art-layout > div{min-width:0;width:100%}
+.prose{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:6 3 3}
+.prose h2,.prose blockquote,.prose figcaption,.prose li{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.prose p{text-align-last:left}
+.art-head .wrap{display:flex;flex-direction:column;align-items:center}
+.art-meta{justify-content:center}
+.art-cover figcaption{align-items:baseline}
+.tags{justify-content:flex-start}
+@media (max-width:1200px){
+  .art-layout{grid-template-columns:minmax(0,720px);gap:0}
+  .share-inline{display:flex}
+}
+@media (max-width:640px){
+  .art-layout{grid-template-columns:minmax(0,1fr);padding:48px var(--gutter) 64px}
+  .art-head{text-align:center;padding:48px 0 36px}
+  .art-head .crumbs{justify-content:center!important}
+  .art-head h1,.art-head .dek{margin-left:auto;margin-right:auto}
+  .art-head .dek{font-size:18px;line-height:1.5}
+  .art-meta{display:flex;justify-content:center;gap:8px 18px;margin-top:30px}
+  .art-cover figcaption{flex-direction:column;gap:4px;font-size:11.5px}
+  .prose{font-size:17.5px;line-height:1.72}
+  .prose > p:first-child::first-letter{font-size:4.6em;padding:.06em .1em 0 0}
+  .prose h2{font-size:28px;margin-top:1.8em}
+  .prose blockquote{font-size:25px;padding:26px 0 24px}
+  .share-inline{justify-content:center}
+  .author-box{text-align:left}
+  .art-nav h4{font-size:24px}
+}
 </style>
 </head>
 <body>
