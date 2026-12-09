@@ -1062,6 +1062,7 @@ footer li a{font-size:14px}
 .store-empty p{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink-3);max-width:46ch;margin-bottom:28px}
 .shelf + .shelf{margin-top:clamp(80px,10vw,150px)}
 .shelf .sec-head > .eyebrow{padding-bottom:10px;white-space:nowrap}
+.shelf-empty{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2vw,28px);color:var(--warm);padding:28px 0 6px;border-top:1px solid var(--line)}
 .shelf-lead{font-family:var(--text);font-size:19px;line-height:1.55;font-weight:300;color:var(--ink-3);max-width:52ch;margin:-12px 0 clamp(36px,4vw,60px)}
 .slot-grid,.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(40px,4vw,64px) var(--col-gap)}
 .product-grid{margin-bottom:clamp(56px,6vw,90px)}
@@ -2315,14 +2316,7 @@ function viewStore(type="all"){
       return `<div class="shelf">
         <div class="sec-head reveal"><div><span class="num">${String(si+1).padStart(2,"0")}</span><h2>${v.name}</h2></div><span class="eyebrow">${items.length} ${items.length === 1 ? "product" : "products"}</span></div>
         <p class="shelf-lead reveal">${esc(v.lead)}</p>
-        ${items.length ? `<div class="product-grid">${items.map(productCard).join("")}</div>` : ""}
-        <div class="slot-grid">${Object.entries(v.cats).map(([ck,c]) => {
-          const n = items.filter(p => p.category === ck).length;
-          return `<article class="slot reveal">
-            <div class="slot-frame"><span class="slot-tag">${k.toUpperCase()}</span>${STORE_ICONS[k]}<em>${n ? n + " available" : "Coming soon"}</em></div>
-            <div class="slot-body"><span class="eyebrow">${n} ${n === 1 ? "product" : "products"}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></div>
-          </article>`;
-        }).join("")}</div>
+        ${items.length ? `<div class="product-grid">${items.map(productCard).join("")}</div>` : `<p class="shelf-empty reveal">No ${k.toUpperCase()} assets yet — the first collection is coming soon.</p>`}
       </div>`;
     }).join("")}
   </div></section>
